@@ -9,5 +9,5 @@ Get the [User Guide](https://github.com/JANECEA/FileSurfer/blob/master/docs/User
 
 Take a look at [Technical Documentation](https://github.com/JANECEA/FileSurfer/blob/master/docs/Documentation/Overview.md).
 
-Look around the generated [Doxygen](https://raw.githubusercontent.com/wiki/JANECEA/FileSurfer/html/index.html).
+Look around the generated [Doxygen](https://JANECEA.github.io/FileSurfer/).
 
