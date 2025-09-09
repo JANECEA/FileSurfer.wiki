@@ -7,7 +7,7 @@ Specification.
 
 Get the [User Guide](https://github.com/JANECEA/FileSurfer/blob/master/docs/UserGuide/UserGuide.md).  
 
-Take a look at [Technical Documentation](https://github.com/JANECEA/FileSurfer/blob/master/docs/Documentation/Overview.md).
+Take a look at the [Technical Documentation](https://github.com/JANECEA/FileSurfer/blob/master/docs/Documentation/Overview.md).
 
 Look around the generated [Doxygen](https://JANECEA.github.io/FileSurfer/).
 
